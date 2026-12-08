@@ -7,7 +7,7 @@
 Python, Linux, security tooling, and command lines that look like they need a decoder ring.
 
 [![GitHub](https://img.shields.io/badge/GitHub-VelkaRepo-181717?style=flat&logo=github)](https://github.com/VelkaRepo)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-username-here)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dionisiuslucky/)
 [![Discord](https://img.shields.io/badge/Discord-697657956216471587-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/users/697657956216471587)
 
 </div>
