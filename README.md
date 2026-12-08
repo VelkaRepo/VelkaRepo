@@ -14,7 +14,7 @@ Python, Linux, security tooling, and command lines that look like they need a de
 
 ```text
 now playing: whatever's in the backlog
-currently building: cmd-unmask
+currently building: arch-caelestia-dotfiles + hn-island
 into: anime, games, Linux, and security rabbit holes
 Silver Wolf main. Soulsborne enjoyer.
 ```
@@ -23,7 +23,7 @@ Silver Wolf main. Soulsborne enjoyer.
 
 #### [cmd-unmask](https://github.com/VelkaRepo/cmd-unmask)
 
-Static command-line de-obfuscation and behavioral triage for SOC analysts and detection engineers. Unpacks common layers, pulls out behaviors and IOCs, and can write SOC notes or Sigma rules. It doesn't execute the command it analyzes.
+Static command-line de-obfuscation and behavioral triage for SOC analysts and detection engineers. Unpacks common layers, pulls out behaviors and IOCs, and can write SOC notes or Sigma rules. It does not execute untrusted commands, so the entire workflow stays static and bounded.
 
 ```bash
 git clone https://github.com/VelkaRepo/cmd-unmask.git
@@ -32,20 +32,22 @@ pip install -e .
 cmd-unmask "suspicious_command_line"
 ```
 
-[![Python](https://img.shields.io/badge/Python-stdlib--only-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/VelkaRepo/cmd-unmask)
+[![Python](https://img.shields.io/badge/Python-stdlib--only-377B)](https://github.com/VelkaRepo/cmd-unmask)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-009688?style=flat)](https://github.com/VelkaRepo/cmd-unmask)
 [![Tests](https://img.shields.io/badge/tests-169%20passed-success?style=flat)](https://github.com/VelkaRepo/cmd-unmask)
 
 ### Other projects in the save folder
 
 - **[HashShield](https://github.com/VelkaRepo/HashShield)** — Hybrid EDR project: ClamAV, YARA, VirusTotal, multi-agent support, and a web dashboard.
-- **[knock](https://github.com/VelkaRepo/knock)** — Directory scanner in Go.
+- **[arch-caelestia-dotfiles](https://github.com/VelkaRepo/arch-caelestia-dotfiles)** — Personal Arch Linux + Hyprland setup with Caelestia Shell, custom theme hooks, SDDM greeter, and a Fuzzel keybinds cheatsheet.
+- **[hn-island](https://github.com/VelkaRepo/hn-island)** — Lightweight Windows floating Hacker News reader built with Rust and Tauri 2.
+- **[knock](https://github.com/VelkaRepo/knock)** — Smart directory scanner in Go.
 - **[cannary](https://github.com/VelkaRepo/cannary)** — Python project with a web interface.
 
 ### Toolkit
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,go,linux,bash,html,git&theme=dark" alt="Python, Go, Linux, Bash, HTML, and Git" />
+  <img src="https://skillicons.dev/icons?i=python,go,rust,linux,bash,html,git&theme=dark" alt="Python, Go, Rust, Linux, Bash, HTML, and Git" />
 </p>
 
 `SOC triage` · `Static analysis` · `YARA` · `MITRE ATT&CK` · `Sigma`
